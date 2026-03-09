@@ -1,0 +1,47 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environments
+venv/
+env/
+.venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Model files
+*.pth
+*.pt
+*.ckpt
+
+# Dataset
+data/
+datasets/
+
+# Logs
+logs/
+*.log
+
+# IDE
+.vscode/
+.idea/
+
+# Python cache
+.cache/
+
+# Matplotlib cache
+.matplotlib/
+
+# PyTorch checkpoints
+checkpoints/
+
+# Temporary files
+*.tmp
+*.temp
